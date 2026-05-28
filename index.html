@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+    <title>Driver TANK 預約接送</title>
+    <script charset="utf-8" src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
+    <style>
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; padding: 20px; background-color: #f4f4f4; }
+        .container { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h2 { text-align: center; color: #333; }
+        label { font-weight: bold; margin-top: 10px; display: block; color: #555; }
+        input, select, button { width: 100%; padding: 12px; margin-top: 5px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 8px; box-sizing: border-box; font-size: 16px; }
+        button { background-color: #06C755; color: white; border: none; font-weight: bold; font-size: 18px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>🚕 Driver TANK 預約表單</h2>
+    
+    <form id="bookingForm">
+        <label>預約日期 Date:</label>
+        <input type="date" id="date" required>
+
+        <label>上車地點 Pick-up:</label>
+        <input type="text" id="pickup" placeholder="例如: 台北市信義區..." required>
+
+        <label>下車地點 Drop-off:</label>
+        <input type="text" id="dropoff" placeholder="例如: 桃園機場第二航廈..." required>
+
+        <label>車款選擇 Car Type:</label>
+        <select id="carType">
+            <option value="Odyssey">本田 Honda Odyssey (七人座)</option>
+            <option value="T6">福斯 VW T6 (九人座)</option>
+        </select>
+
+        <button type="button" onclick="testSubmit()">確認送出 Submit</button>
+    </form>
+</div>
+
+<script>
+    // 這是一個測試按鈕，之後我們會把這裡改成送資料給 Make.com 的邏輯
+    function testSubmit() {
+        alert("恭喜老闆！表單前端架設成功！下一步準備把資料送給 Make 啦！");
+    }
+</script>
+
+</body>
+</html>
